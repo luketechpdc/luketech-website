@@ -15,12 +15,20 @@ export default async function Home() {
   const { data } = await sanityFetch({ query: HOME_PROJECTS_QUERY });
 
   const projects = (Array.isArray(data) ? data : []).map(
-    (project: any) => ({
-      title: project.title as string,
-      type: project.type as string,
-      location: project.location as string,
-      image: getImageUrl(project.image as SanityImageSource),
-    })
+    (project: any) => {
+      let imageUrl = '/images/imageOne.jpeg';
+      if (project.image) {
+        const generated = getImageUrl(project.image as SanityImageSource);
+        if (generated) imageUrl = generated;
+      }
+      
+      return {
+        title: project.title as string || 'Untitled Project',
+        type: project.type as string || 'General',
+        location: project.location as string || 'Unknown',
+        image: imageUrl,
+      };
+    }
   );
 
   return (

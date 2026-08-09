@@ -9,7 +9,7 @@ const AboutSection = () => {
         {/* Left: Drilling Image */}
         <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
           <Image
-            src="/images/hero-image.jpeg"
+            src="/images/IMG_9758(2).PNG"
             alt="Luketech drilling operations"
             fill
             sizes="(max-width: 1023px) 100vw, 50vw"
