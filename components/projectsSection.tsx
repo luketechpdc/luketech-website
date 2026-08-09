@@ -67,7 +67,7 @@ const ProjectsSection = ({ projects }: { projects: HomeProject[] }) => {
 
     const interval = setInterval(() => {
       setCurrent((prev) => (prev === projects.length - 1 ? 0 : prev + 1));
-    }, 4000);
+    }, 5000);
 
     return () => clearInterval(interval);
   }, [projects.length]);
