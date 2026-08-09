@@ -9,57 +9,12 @@ import {
 } from "react-icons/fa6";
 import { useInView } from "@/hooks/useInView";
 
-const PROJECTS = [
-  {
-    number: "01",
-    title: "Industrial Borehole",
-    type: "Industrial",
-    location: "Alimosho, Lagos",
-    image: "/images/imageOne.jpeg",
-  },
-  {
-    number: "02",
-    title: "Estate Water Scheme",
-    type: "Residential Estate",
-    location: "Lekki, Lagos",
-    image: "/images/imageTwo.jpeg",
-  },
-  {
-    number: "03",
-    title: "Farm Irrigation System",
-    type: "Agricultural",
-    location: "Abeokuta, Ogun State",
-    image: "/images/imageThree.jpeg",
-  },
-  {
-    number: "04",
-    title: "Commercial Borehole",
-    type: "Commercial",
-    location: "Ikeja, Lagos",
-    image: "/images/imageFour.jpeg",
-  },
-  {
-    number: "05",
-    title: "Community Water Project",
-    type: "Community",
-    location: "Ibadan, Oyo State",
-    image: "/images/imageFive.jpeg",
-  },
-  {
-    number: "06",
-    title: "Factory Water Supply",
-    type: "Industrial",
-    location: "Agbara, Ogun State",
-    image: "/images/imageSix.jpeg",
-  },
-  {
-    number: "07",
-    title: "School Borehole System",
-    type: "Institutional",
-    location: "Surulere, Lagos",
-    image: "/images/imageSeven.jpeg",
-  },
-];
+type HomeProject = {
+  title: string;
+  type: string;
+  location: string;
+  image: string;
+};
 
 const LOCATIONS = [
   "Lagos",
@@ -74,14 +29,14 @@ const LOCATIONS = [
   "Rivers",
 ];
 
-const ProjectsSection = () => {
+const ProjectsSection = ({ projects }: { projects: HomeProject[] }) => {
   const [current, setCurrent] = useState(0);
   const [isChanging, setIsChanging] = useState(false);
 
   const [headerRef, headerInView] = useInView(0.3);
   const [coverageRef, coverageInView] = useInView(0.3);
 
-  const project = PROJECTS[current];
+  const project = projects[current];
 
   const changeProject = (index: number) => {
     if (isChanging) return;
@@ -95,25 +50,27 @@ const ProjectsSection = () => {
   };
 
   const previousProject = () => {
-    const previous = current === 0 ? PROJECTS.length - 1 : current - 1;
+    const previous = current === 0 ? projects.length - 1 : current - 1;
 
     changeProject(previous);
   };
 
   const nextProject = () => {
-    const next = current === PROJECTS.length - 1 ? 0 : current + 1;
+    const next = current === projects.length - 1 ? 0 : current + 1;
 
     changeProject(next);
   };
 
   // Auto-slide
   useEffect(() => {
+    if (projects.length === 0) return;
+
     const interval = setInterval(() => {
-      setCurrent((prev) => (prev === PROJECTS.length - 1 ? 0 : prev + 1));
+      setCurrent((prev) => (prev === projects.length - 1 ? 0 : prev + 1));
     }, 4000);
 
     return () => clearInterval(interval);
-  }, []);
+  }, [projects.length]);
 
   const handlePrev = () => {
     previousProject();
@@ -122,6 +79,8 @@ const ProjectsSection = () => {
   const handleNext = () => {
     nextProject();
   };
+
+  if (!project) return null;
 
   return (
     <section className="bg-white">
@@ -173,13 +132,13 @@ const ProjectsSection = () => {
             {/* Project Number */}
             <div className="absolute left-6 top-6 md:left-8 md:top-8">
               <span className="font-mono text-sm text-white/80">
-                {project.number}
+                {String(current + 1).padStart(2, "0")}
               </span>
 
               <span className="mx-2 text-white/30">/</span>
 
               <span className="font-mono text-sm text-white/40">
-                {String(PROJECTS.length).padStart(2, "0")}
+                {String(projects.length).padStart(2, "0")}
               </span>
             </div>
           </div>
@@ -233,7 +192,7 @@ const ProjectsSection = () => {
 
           {/* Project Progress */}
           <div className="mt-6 flex gap-2">
-            {PROJECTS.map((_, index) => (
+            {projects.map((_, index) => (
               <button
                 key={index}
                 type="button"

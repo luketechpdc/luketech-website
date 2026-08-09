@@ -1,5 +1,7 @@
 import { type SchemaTypeDefinition } from 'sanity'
+import { homeProjectType } from './homeProject'
+import { projectType } from './project'
 
 export const schema: { types: SchemaTypeDefinition[] } = {
-  types: [],
+  types: [projectType, homeProjectType],
 }

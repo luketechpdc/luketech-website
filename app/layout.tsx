@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { SanityLive } from "@/sanity/lib/live";
 import Navbar from "@/components/ui/navbar";
 import WhatsAppFAB from "@/components/ui/whatsappFAB";
 import { Toaster } from "sonner";
@@ -112,6 +113,7 @@ export default function RootLayout({
           {children}
         </main>
         <WhatsAppFAB />
+        <SanityLive />
       </body>
     </html>
   );

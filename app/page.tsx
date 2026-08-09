@@ -7,8 +7,22 @@ import ProjectsSection from "@/components/projectsSection";
 import ServicesSection from "@/components/servicesSection";
 import HomeStats from "@/components/ui/homestats";
 import WhyChooseUs from "@/components/whychooseusSection";
+import { getImageUrl, type SanityImageSource } from "@/sanity/lib/image";
+import { sanityFetch } from "@/sanity/lib/live";
+import { HOME_PROJECTS_QUERY } from "@/sanity/lib/queries";
 
-export default function Home() {
+export default async function Home() {
+  const { data } = await sanityFetch({ query: HOME_PROJECTS_QUERY });
+
+  const projects = (Array.isArray(data) ? data : []).map(
+    (project: any) => ({
+      title: project.title as string,
+      type: project.type as string,
+      location: project.location as string,
+      image: getImageUrl(project.image as SanityImageSource),
+    })
+  );
+
   return (
     <div>
       <HeroSection />
@@ -16,7 +30,7 @@ export default function Home() {
       <AboutSection />
       <ServicesSection />
       <WhyChooseUs />
-      <ProjectsSection />
+      <ProjectsSection projects={projects} />
       <FAQSection />
       <CTASection />
       <Footer />
