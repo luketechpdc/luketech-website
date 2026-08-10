@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/images/og-image.jpeg",
+        url: "/images/og-image.png",
         width: 1200,
         height: 630,
         alt: "Luketech Plumbing and Drilling Ltd - Professional Borehole Drilling and Water Solutions",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     description:
       "Professional borehole drilling, geophysical surveys, water exploration, pump installation, and maintenance services in Lagos and across Nigeria.",
 
-    images: ["/images/og-image.jpeg"],
+    images: ["/images/og-image.png"],
   },
 
   robots: {

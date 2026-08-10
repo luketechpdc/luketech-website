@@ -30,6 +30,11 @@ const PROJECTS = [
     location: "Lagos",
     description: "One of the deepest projects in the company's history",
   },
+  {
+    title: "Estate Water Scheme",
+    location: "Lekki, Lagos",
+    description: "Complete borehole and pump system for a residential estate",
+  },
 ];
 
 const AboutTrackRecord = () => {

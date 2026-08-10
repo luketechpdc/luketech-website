@@ -10,23 +10,27 @@ const TIMELINE = [
       "Luketech begins operations with its first project in Egbeda, Lagos.",
   },
   {
-    label: "",
-    title: "Growth",
-    subtitle: "Expanding Our Work",
+    label: "1990s–2000s",
+    title: "Building Experience",
     description:
-      "The company grows its capabilities across plumbing, borehole drilling, water supply, and related services.",
+      "Expanded from plumbing and water-related works into borehole drilling and water infrastructure.",
   },
   {
-    label: "",
-    title: "Expanding Across Nigeria",
+    label: "2010s",
+    title: "Expanding Capability",
     description:
-      "Projects extend across more than 10 states, serving residential, commercial, industrial, institutional, and government clients.",
+      "Began undertaking larger residential, commercial and industrial water projects.",
+  },
+  {
+    label: "2020s",
+    title: "Industrial & Institutional Projects",
+    description:
+      "Expanded its project portfolio to include major industrial, institutional and government clients.",
   },
   {
     label: "Today",
-    title: "1,500+ Boreholes",
-    description:
-      "After more than three decades in the field, Luketech continues to deliver water infrastructure projects across Nigeria.",
+    title: "Water Infrastructure Across Nigeria",
+    description: "1,500+ boreholes and projects across 10+ states.",
   },
 ];
 
@@ -56,20 +60,15 @@ const AboutTimeline = () => {
           </p>
 
           <div className="mt-14">
-            {TIMELINE.map(({ label, title, subtitle, description }, index) => (
+            {TIMELINE.map(({ label, title, description }, index) => (
               <div
                 key={title}
-                className="grid gap-4 border-l-2 border-[#2E96A3]/30 pb-10 pl-6 last:border-transparent last:pb-0 md:grid-cols-[140px_1fr] md:gap-10 md:pl-8"
+                className="grid gap-4 border-l-2 border-[#2E96A3]/30 pb-10 pl-6 last:border-transparent last:pb-0 md:grid-cols-[170px_1fr] md:gap-10 md:pl-8"
               >
                 <span className="text-xl font-bold text-[#2E96A3]">
                   {label}
                 </span>
                 <div>
-                  {subtitle && (
-                    <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#2E96A3]">
-                      {subtitle}
-                    </p>
-                  )}
                   <h3 className="text-xl font-semibold text-slate-900">
                     {title}
                   </h3>

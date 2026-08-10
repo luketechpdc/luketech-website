@@ -16,7 +16,7 @@ export default async function Home() {
 
   const projects = (Array.isArray(data) ? data : []).map(
     (project: any) => {
-      let imageUrl = '/images/imageOne.jpeg';
+      let imageUrl = '/images/imageOne.png';
       if (project.image) {
         const generated = getImageUrl(project.image as SanityImageSource);
         if (generated) imageUrl = generated;
