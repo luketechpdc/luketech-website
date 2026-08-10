@@ -17,7 +17,7 @@ const SERVICES = [
     title: "Geophysical Survey",
     description:
       "We investigate subsurface conditions using Vertical Electrical Sounding (VES) to identify aquifer depth, thickness, and likely yield before drilling begins.",
-    image: "/images/imageOne.png",
+    image: "/images/geo-survey.png",
   },
   {
     icon: FaGears,
@@ -25,7 +25,7 @@ const SERVICES = [
     title: "Borehole Drilling",
     description:
       "Our experienced field team drills to the recommended depth and specifications, adapting to actual underground conditions to deliver a properly constructed borehole.",
-    image: "/images/imageTwo.png",
+    image: "/images/borehole.png",
   },
   {
     icon: FaDroplet,
@@ -33,7 +33,7 @@ const SERVICES = [
     title: "Pump Installation",
     description:
       "We install and test pump systems suited to the borehole's actual yield, ensuring reliable water delivery for homes, businesses, farms, and industrial facilities.",
-    image: "/images/imageThree.png",
+    image: "/images/pump-installation.png",
   },
   {
     icon: FaWrench,

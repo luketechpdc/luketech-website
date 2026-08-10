@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     description:
       "Professional borehole drilling, geophysical surveys, water exploration, pump installation, and maintenance services in Lagos and across Nigeria.",
 
-    images: ["/images/og-image.png"],
+    images: ["/images/og-image.jpeg"],
   },
 
   robots: {
