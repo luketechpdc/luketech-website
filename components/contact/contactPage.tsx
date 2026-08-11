@@ -1,5 +1,7 @@
 "use client";
 
+import { sendGAEvent } from "@next/third-parties/google";
+import { usePathname } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { FaPhone, FaWhatsapp } from "react-icons/fa6";
 import { toast } from "sonner";
@@ -55,6 +57,7 @@ const ContactPage = () => {
   const [form, setForm] = useState<FormData>(INITIAL);
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<"idle" | "loading">("idle");
+  const pathname = usePathname();
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>,
@@ -206,6 +209,7 @@ const ContactPage = () => {
               <div className="pt-2">
                 <button
                   type="submit"
+                  onClick={() => sendGAEvent("event", "contact_submit", { path: pathname })}
                   disabled={status === "loading"}
                   className="border border-[#2E96A3] bg-transparent px-8 py-3 text-sm font-medium text-[#2E96A3] transition-all duration-300 hover:bg-[#2E96A3] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
                 >

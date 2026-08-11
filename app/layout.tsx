@@ -6,6 +6,8 @@ import WhatsAppFAB from "@/components/ui/whatsappFAB";
 import { Toaster } from "sonner";
 import { Bricolage_Grotesque } from "next/font/google";
 import CloudflareAnalytics from "@/components/analytics/cloudflare-analytics";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { GA_ID } from "@/utils/env";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.luketechpdc.com"),
@@ -115,6 +117,7 @@ export default function RootLayout({
         </main>
         <WhatsAppFAB />
         <SanityLive />
+        <GoogleAnalytics gaId={GA_ID} />
         <CloudflareAnalytics />
       </body>
     </html>

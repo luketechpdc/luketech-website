@@ -1,6 +1,7 @@
 "use client";
 import { FaWhatsapp } from "react-icons/fa6";
 import { usePathname } from "next/navigation";
+import { sendGAEvent } from "@next/third-parties/google";
 
 const WhatsAppFAB = () => {
   const pathname = usePathname();
@@ -9,6 +10,7 @@ const WhatsAppFAB = () => {
 
   return (
     <a
+      onClick={() => sendGAEvent("event", "whatsapp_click", { path: pathname })}
       href="https://wa.me/2348023431553?text=Hello%2C%20I%27m%20interested%20in%20your%20borehole%20drilling%20and%20water%20solution%20services.%20I%27d%20like%20to%20make%20an%20inquiry."
       target="_blank"
       rel="noopener noreferrer"
