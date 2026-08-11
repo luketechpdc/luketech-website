@@ -5,6 +5,7 @@ import Navbar from "@/components/ui/navbar";
 import WhatsAppFAB from "@/components/ui/whatsappFAB";
 import { Toaster } from "sonner";
 import { Bricolage_Grotesque } from "next/font/google";
+import CloudflareAnalytics from "@/components/analytics/cloudflare-analytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.luketechpdc.com"),
@@ -114,6 +115,7 @@ export default function RootLayout({
         </main>
         <WhatsAppFAB />
         <SanityLive />
+        <CloudflareAnalytics />
       </body>
     </html>
   );
