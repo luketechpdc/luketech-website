@@ -6,7 +6,6 @@ import {
   FaGears,
   FaDroplet,
   FaWrench,
-  FaArrowRightLong,
 } from "react-icons/fa6";
 import { useInView } from "@/hooks/useInView";
 
@@ -138,10 +137,10 @@ function ServiceCard({
         <div className="flex flex-col justify-between p-8 md:p-12 lg:p-16">
           {/* Top */}
           <div className="flex items-center justify-between">
-            <span className="font-mono text-sm text-slate-300">{number}</span>
+            <span className="font-mono text-sm text-slate-400">{number}</span>
 
             <div
-              className={`rounded-lg bg-[#2E96A3]/20 p-3 transition-all duration-500 ${
+              className={`rounded-xl bg-[#2E96A3]/20 p-3.5 transition-all duration-500 ${
                 inView ? "scale-100" : "scale-0"
               }`}
               style={{ transitionDelay: `${300 + index * 100}ms` }}
@@ -151,9 +150,9 @@ function ServiceCard({
           </div>
 
           {/* Main Content */}
-          <div className="mt-10 lg:mt-20">
+          <div className="mt-12 lg:mt-16">
             <h3
-                          className={`text-2xl font-semibold tracking-tight text-slate-900 transition-all duration-500 md:text-5xl ${
+              className={`text-2xl font-semibold tracking-tight text-slate-900 transition-all duration-500 md:text-5xl ${
                 inView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
               }`}
               style={{ transitionDelay: `${200 + index * 100}ms` }}
@@ -169,16 +168,6 @@ function ServiceCard({
             >
               {description}
             </p>
-
-            <div
-              className={`mt-8 flex items-center gap-3 text-sm font-medium text-slate-900 transition-all duration-500 ${
-                inView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
-              }`}
-              style={{ transitionDelay: `${500 + index * 100}ms` }}
-            >
-              <span>Learn more</span>
-              <FaArrowRightLong className="transition-transform duration-300 group-hover:translate-x-2" />
-            </div>
           </div>
         </div>
       </div>

@@ -74,7 +74,7 @@ const Footer = () => {
                   Info@luketechpdc.com
                 </a>
               </p>
-              <p>Lagos, Nigeria</p>
+              <p>Ogun, Nigeria</p>
             </div>
           </div>
         </div>
