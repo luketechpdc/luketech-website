@@ -4,7 +4,7 @@ import Footer from "@/components/footer";
 export const metadata: Metadata = {
   title: "Our Projects | Borehole Drilling & Water Solutions",
   description:
-    "Explore our portfolio of borehole drilling, pump installation, geophysical surveys, and water infrastructure projects completed across Lagos and Nigeria.",
+    "Explore our portfolio of borehole drilling, pump installation, geophysical surveys, and water infrastructure projects completed across Ogun and Nigeria.",
 };
 
 export default function ProjectsLayout({

@@ -286,7 +286,7 @@ const ContactPage = () => {
                 Location
               </p>
               <p className="mt-3 text-xl font-bold text-white">
-                Lagos, Nigeria
+                Ogun, Nigeria
               </p>
             </div>
           </div>

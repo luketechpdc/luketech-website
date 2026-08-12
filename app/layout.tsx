@@ -14,14 +14,14 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "Borehole Drilling Company in Lagos | Luketech Plumbing and Drilling Ltd",
+      "Borehole Drilling Company in Ogun | Luketech Plumbing and Drilling Ltd",
     template: "%s | Luketech Plumbing and Drilling Ltd",
   },
   description:
-    "Luketech Plumbing and Drilling Ltd offers professional borehole drilling, geophysical surveys, water exploration, borehole installation, pump systems, and maintenance services for homes, estates, farms, commercial, and industrial properties in Lagos and across Nigeria.",
+    "Luketech Plumbing and Drilling Ltd offers professional borehole drilling, geophysical surveys, water exploration, borehole installation, pump systems, and maintenance services for homes, estates, farms, commercial, and industrial properties in Ogun and across Nigeria.",
   keywords: [
-    "borehole drilling company in Lagos",
-    "borehole drilling in Lagos",
+    "borehole drilling company in Ogun",
+    "borehole drilling in Ogun",
     "borehole drilling Nigeria",
     "borehole installation",
     "borehole maintenance",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     "water exploration",
     "water borehole",
     "borehole pump installation",
-    "borehole services in Lagos",
+    "borehole services in Ogun",
   ],
   authors: [
     {
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
       "Professional Borehole Drilling & Water Solutions | Luketech Plumbing and Drilling Ltd",
 
     description:
-      "Luketech Plumbing and Drilling Ltd delivers data-driven borehole drilling and water solutions, from geophysical surveys and water exploration to drilling, pump installation, completion, and ongoing maintenance in Lagos and across Nigeria.",
+      "Luketech Plumbing and Drilling Ltd delivers data-driven borehole drilling and water solutions, from geophysical surveys and water exploration to drilling, pump installation, completion, and ongoing maintenance in Ogun and across Nigeria.",
 
     images: [
       {
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
       "Professional Borehole Drilling & Water Solutions | Luketech Plumbing and Drilling Ltd",
 
     description:
-      "Professional borehole drilling, geophysical surveys, water exploration, pump installation, and maintenance services in Lagos and across Nigeria.",
+      "Professional borehole drilling, geophysical surveys, water exploration, pump installation, and maintenance services in Ogun and across Nigeria.",
 
     images: ["/images/og-image.jpeg"],
   },

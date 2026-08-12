@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ContactPage from "@/components/contact/contactPage";
 import Footer from "@/components/footer";
+import LocationSection from "@/components/locationSection";
 
 export const metadata: Metadata = {
   title: "Contact Luketech | Borehole Drilling & Water Solutions",
@@ -12,6 +13,7 @@ export default function Page() {
   return (
     <>
       <ContactPage />
+      <LocationSection />
       <Footer />
     </>
   );

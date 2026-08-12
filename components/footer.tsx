@@ -1,8 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaPhone, FaXTwitter } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
 
 const Footer = () => {
+  const MAPS_QUERY = encodeURIComponent(
+    "Luketech Plumbing and Drilling Company Ltd"
+  );
+  const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${MAPS_QUERY}`;
   return (
     <footer className="bg-[#071426] text-white">
       <div className="mx-auto max-w-7xl px-6 py-16 md:px-12 md:py-20 lg:px-20">
@@ -74,7 +78,24 @@ const Footer = () => {
                   Info@luketechpdc.com
                 </a>
               </p>
-              <p>Ogun, Nigeria</p>
+              <a
+                href={directionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Luketech's location in Google Maps"
+                className="group flex items-center gap-3 py-2.5 transition-all duration-300 "
+              >
+                <span className="text-sm text-white/50 transition-colors duration-300 group-hover:text-white/80">
+                  Obafemi Owode, Ogun State, Nigeria
+                </span>
+
+                <span
+                  className="text-sm leading-none text-white/40 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white group-hover:text-xl"
+                  aria-hidden="true"
+                >
+                  ↗
+                </span>
+              </a>
             </div>
           </div>
         </div>
