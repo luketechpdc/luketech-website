@@ -18,7 +18,7 @@ const AboutFounder = () => {
           {/* Photo */}
           <div className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-slate-100">
             <Image
-              src="/images/imageTwo.png"
+              src="/images/luketech-founder.png"
               alt="Luketech founder"
               fill
               className="object-cover"
