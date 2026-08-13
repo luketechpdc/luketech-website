@@ -221,6 +221,26 @@ const ContactPage = () => {
 
           {/* Right: Contact Info */}
           <div className="flex flex-col gap-12 lg:pt-0">
+            {/* Availability */}
+            <div>
+              <p className="text-xs font-medium uppercase tracking-[0.15em] text-white/30">
+                Current Availability
+              </p>
+              <div className="mt-3 flex items-center gap-2.5">
+                <span className="relative flex h-2 w-2">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+                </span>
+                <span className="text-base font-semibold text-white">
+                  Available for new projects
+                </span>
+              </div>
+              <p className="mt-2 text-sm leading-relaxed text-white/40">
+                We're currently accepting new projects. Response time: within 24
+                hours.
+              </p>
+            </div>
+
             {/* Phone */}
             <div>
               <p className="text-xs font-medium uppercase tracking-[0.15em] text-white/30">
