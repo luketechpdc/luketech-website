@@ -50,7 +50,7 @@ const FAQS = [
   },
   {
     number: "08",
-    question: "Do you work outside Lagos?",
+    question: "Do you work outside Ogun state?",
     answer:
       "Yes. Luketech has completed projects across multiple states in Nigeria and provides water infrastructure solutions for clients in different regions.",
   },
