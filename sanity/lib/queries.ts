@@ -33,3 +33,11 @@ export const HOME_PROJECTS_QUERY = defineQuery(/* groq */ `
     }
   }
 `)
+
+export const AVAILABILITY_BADGE_QUERY = defineQuery(/* groq */ `
+  *[_type == "availabilityBadge"][0] {
+    status,
+    message,
+    responseTime
+  }
+`)

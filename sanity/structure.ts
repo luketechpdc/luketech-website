@@ -12,10 +12,12 @@ export const structure: StructureResolver = (S) =>
         .icon(CheckmarkCircleIcon)
         .child(
           S.editor()
-            .id('availabilityBadge')
             .schemaType('availabilityBadge')
             .documentId('availabilityBadge'),
         ),
       S.divider(),
-      ...S.documentTypeListItems(),
+      // Exclude the availabilityBadge type so it doesn't duplicate the singleton above
+      ...S.documentTypeListItems().filter(
+        (listItem) => listItem.getId() !== 'availabilityBadge',
+      ),
     ])
