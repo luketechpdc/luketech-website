@@ -28,7 +28,7 @@ const CTASection = () => {
           </h2>
 
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/50 md:text-lg">
-            Whether you're planning a borehole for your home, estate, farm, business, or industrial facility, let's discuss your requirements.
+            Whether you&apos;re planning a borehole for your home, estate, farm, business, or industrial facility, let&apos;s discuss your requirements.
           </p>
 
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">

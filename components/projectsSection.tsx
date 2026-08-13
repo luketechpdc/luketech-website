@@ -105,7 +105,7 @@ const ProjectsSection = ({ projects }: { projects: HomeProject[] }) => {
           </div>
 
           <p className="max-w-md text-base leading-7 text-slate-600 md:text-lg">
-            A look at some of the water infrastructure projects we've delivered
+            A look at some of the water infrastructure projects we&apos;ve delivered
             across homes, businesses, farms, and industrial facilities.
           </p>
         </div>

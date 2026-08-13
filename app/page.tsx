@@ -11,11 +11,18 @@ import { getImageUrl, type SanityImageSource } from "@/sanity/lib/image";
 import { sanityFetch } from "@/sanity/lib/live";
 import { HOME_PROJECTS_QUERY } from "@/sanity/lib/queries";
 
+type HomeProject = {
+  title?: string;
+  type?: string;
+  location?: string;
+  image?: SanityImageSource | null;
+};
+
 export default async function Home() {
   const { data } = await sanityFetch({ query: HOME_PROJECTS_QUERY });
 
   const projects = (Array.isArray(data) ? data : []).map(
-    (project: any) => {
+    (project: HomeProject) => {
       let imageUrl = '/images/imageOne.png';
       if (project.image) {
         const generated = getImageUrl(project.image as SanityImageSource);

@@ -120,7 +120,7 @@ export default function ProjectsPageClient({
               Planning a water project?
             </h2>
             <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-white/50">
-              Tell us about your requirements and we'll provide a free
+              Tell us about your requirements and we&apos;ll provide a free
               consultation and quote.
             </p>
             <Link

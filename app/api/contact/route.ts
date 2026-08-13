@@ -18,7 +18,7 @@ export async function POST(request: Request) {
       ContactEmail({ firstName, lastName, email, phone, service, location, message }),
     );
 
-    const { data, error } = await resend.emails.send({
+    const { error } = await resend.emails.send({
       from: EMAIL_FROM!,
       to: OWNER_EMAIL!,
       replyTo: email,

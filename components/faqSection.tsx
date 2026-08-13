@@ -82,12 +82,12 @@ const FAQSection = () => {
             </p>
 
             <h2 className="mt-4 max-w-md text-4xl font-semibold leading-[1.1] tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
-              We've got clear answers.
+              We&apos;ve got clear answers.
             </h2>
 
             <p className="mt-6 max-w-sm text-base leading-7 text-slate-500">
               From drilling depth and project costs to installation and
-              maintenance, here's what you need to know before getting started.
+              maintenance, here&apos;s what you need to know before getting started.
             </p>
 
             <Link

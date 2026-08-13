@@ -60,7 +60,7 @@ const AboutTimeline = () => {
           </p>
 
           <div className="mt-14">
-            {TIMELINE.map(({ label, title, description }, index) => (
+            {TIMELINE.map(({ label, title, description }) => (
               <div
                 key={title}
                 className="grid gap-4 border-l-2 border-[#2E96A3]/30 pb-10 pl-6 last:border-transparent last:pb-0 md:grid-cols-[170px_1fr] md:gap-10 md:pl-8"

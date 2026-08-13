@@ -17,13 +17,13 @@ const AboutCTA = () => {
           }`}
         >
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#2E96A3]">
-            Let's Work Together
+            Let&apos;s Work Together
           </p>
           <h2 className="mt-4 text-3xl font-semibold leading-[1.15] tracking-tight text-white md:text-4xl lg:text-5xl">
             Discuss Your Project
           </h2>
           <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-white/50">
-            Tell us about your water needs and we'll provide a free consultation
+            Tell us about your water needs and we&apos;ll provide a free consultation
             and quote.
           </p>
           <Link

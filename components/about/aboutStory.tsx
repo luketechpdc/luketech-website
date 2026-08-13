@@ -28,7 +28,7 @@ const AboutStory = () => {
               industries, and government projects across Nigeria.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-500">
-              Over more than three decades, we've built our reputation project
+              Over more than three decades, we&apos;ve built our reputation project
               by project — combining practical field experience, quality
               workmanship, and a commitment to seeing every job through.
             </p>
