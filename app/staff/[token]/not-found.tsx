@@ -13,17 +13,10 @@ const DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encode
 
 export default function StaffNotFound() {
   return (
-    <section className="relative min-h-screen overflow-hidden bg-gradient-to-b from-[#030B24] via-[#030B24] to-black/95 text-white">
-      <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-[-8rem] h-80 w-80 -translate-x-1/2 rounded-full bg-[#2E96A3]/10 blur-[110px]" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2E96A3]/60 to-transparent" />
-      </div>
-
+    <section className="relative min-h-screen bg-[#030B24] text-white">
       <div className="relative mx-auto max-w-lg px-4 pb-20 pt-28 md:px-8 md:pt-32">
         <div className="relative animate-[fadeInUp_0.5s_ease-out_both] overflow-hidden border border-white/10 bg-[#071426]/95 px-6 py-12 text-center shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)] md:px-10">
-          <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-transparent via-[#2E96A3] to-transparent" />
-
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-[#2E96A3]/30 bg-[#2E96A3]/10 text-xl text-[#2E96A3]">
+          <div className="mx-auto flex justify-center text-2xl text-[#2E96A3]">
             <FaCircleExclamation />
           </div>
 

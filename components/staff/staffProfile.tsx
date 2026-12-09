@@ -84,28 +84,15 @@ export default function StaffProfile({
   const isActive = status === "active";
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-gradient-to-b from-[#030B24] via-[#030B24] to-black/95 text-white">
-      {/* Brand glow + top accent */}
-      <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-[-8rem] h-80 w-80 -translate-x-1/2 rounded-full bg-[#2E96A3]/10 blur-[110px]" />
-        <div className="absolute bottom-[-6rem] right-[-4rem] h-72 w-72 rounded-full bg-[#2E96A3]/5 blur-[120px]" />
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2E96A3]/60 to-transparent" />
-      </div>
-
+    <section className="relative min-h-screen bg-[#030B24] text-white">
       <div className="relative mx-auto max-w-3xl px-4 pb-16 pt-24 md:px-8 md:pt-28">
-        <div className="mb-6 flex items-center justify-center gap-3">
-          <span className="h-px w-8 bg-[#2E96A3]/60" />
-          <p className="text-[10px] font-semibold uppercase tracking-[0.35em] text-white/40">
-            Verified staff record
-          </p>
-          <span className="h-px w-8 bg-[#2E96A3]/60" />
-        </div>
+        <p className="mb-6 text-center text-[10px] font-semibold uppercase tracking-[0.35em] text-white/40">
+          Verified staff record
+        </p>
 
         <article className="relative animate-[fadeInUp_0.6s_ease-out_both] overflow-hidden border border-white/10 bg-[#071426]/95 shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)]">
-          <div className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-transparent via-[#2E96A3] to-transparent" />
-
           {/* Header */}
-          <header className="flex items-center justify-between gap-4 border-b border-white/10 bg-white/2 px-5 py-4 md:px-7">
+          <header className="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-4 md:px-7">
             <div className="flex items-center gap-3">
               <Image
                 src="/images/white-navbar-logo.png"
@@ -133,16 +120,7 @@ export default function StaffProfile({
 
           {/* Body */}
           <div className="grid gap-8 p-5 md:grid-cols-[240px_1fr] md:p-8">
-            <div className="relative mx-auto w-full max-w-[240px] md:mx-0">
-              <div
-                aria-hidden
-                className="absolute -left-2 -top-2 z-10 h-14 w-14 border-l-2 border-t-2 border-[#2E96A3]/50"
-              />
-              <div
-                aria-hidden
-                className="absolute -bottom-2 -right-2 z-10 h-14 w-14 border-b-2 border-r-2 border-[#2E96A3]/50"
-              />
-
+            <div className="mx-auto w-full max-w-[240px] md:mx-0">
               {photoUrl ? (
                 <div className="relative aspect-4/5 w-full overflow-hidden border border-white/10 bg-white/5">
                   <Image
@@ -153,26 +131,10 @@ export default function StaffProfile({
                     sizes="(max-width: 768px) 100vw, 240px"
                     className="object-cover"
                   />
-                  <div className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/85 via-black/30 to-transparent px-3 pb-2.5 pt-10">
-                    <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-white/55">
-                      Staff ID
-                    </span>
-                    <span className="text-[9px] font-medium uppercase tracking-[0.15em] text-[#2E96A3]">
-                      {badgeLabel}
-                    </span>
-                  </div>
                 </div>
               ) : (
-                <div className="relative flex aspect-4/5 w-full items-center justify-center overflow-hidden border border-white/10 bg-gradient-to-br from-[#0B1B3A] to-[#030B24] text-5xl font-semibold tracking-tight text-white/20">
+                <div className="flex aspect-4/5 w-full items-center justify-center border border-white/10 bg-white/5 text-5xl font-semibold tracking-tight text-white/20">
                   {getInitials(name)}
-                  <div className="absolute inset-x-0 bottom-0 flex items-end justify-between px-3 pb-2.5">
-                    <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-white/40">
-                      Staff ID
-                    </span>
-                    <span className="text-[9px] font-medium uppercase tracking-[0.15em] text-[#2E96A3]">
-                      {badgeLabel}
-                    </span>
-                  </div>
                 </div>
               )}
             </div>
