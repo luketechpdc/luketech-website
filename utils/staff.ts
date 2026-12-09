@@ -90,22 +90,15 @@ export function getStaffProfilePath(token: string): string {
 
 /**
  * Builds the public URL that a staff ID QR code should point to.
- * `NEXT_PUBLIC_SITE_URL` should be set in production so printed codes
- * always resolve to the canonical domain.
+ * `NEXT_PUBLIC_SITE_URL` should be set when the production domain changes;
+ * otherwise the canonical Luketech domain is used so QR codes generated from
+ * a local or preview Studio never encode localhost.
  */
 export function getStaffProfileUrl(token: string): string {
   const path = getStaffProfilePath(token);
   const configuredBase = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "");
 
-  if (configuredBase) {
-    return `${configuredBase}${path}`;
-  }
-
-  if (typeof window !== "undefined") {
-    return `${window.location.origin}${path}`;
-  }
-
-  return `${FALLBACK_SITE_URL}${path}`;
+  return `${configuredBase || FALLBACK_SITE_URL}${path}`;
 }
 
 export function isStaffStatus(value: unknown): value is StaffStatus {

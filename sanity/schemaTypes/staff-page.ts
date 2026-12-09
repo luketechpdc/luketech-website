@@ -80,7 +80,7 @@ export const staffType = defineType({
       title: "QR token",
       type: "string",
       description:
-        "Generated automatically when the record is created and embedded in the staff ID QR code. Do not change it after the ID has been printed.",
+        "Generated automatically when the record is created. Use the Download QR button to get a print-ready PNG for the ID card, and do not change the token after the ID has been printed.",
       initialValue: () => generateStaffToken(),
       components: {
         input: StaffQrTokenInput,
