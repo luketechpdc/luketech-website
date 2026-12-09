@@ -1,4 +1,4 @@
-import { defineQuery } from 'next-sanity'
+import { defineQuery } from "next-sanity";
 
 export const PROJECTS_QUERY = defineQuery(/* groq */ `
   *[_type == "project"] | order(_createdAt asc) {
@@ -16,7 +16,7 @@ export const PROJECTS_QUERY = defineQuery(/* groq */ `
       alt
     }
   }
-`)
+`);
 
 export const HOME_PROJECTS_QUERY = defineQuery(/* groq */ `
   *[_type == "homeProject"] | order(_createdAt asc) {
@@ -32,7 +32,7 @@ export const HOME_PROJECTS_QUERY = defineQuery(/* groq */ `
       alt
     }
   }
-`)
+`);
 
 export const AVAILABILITY_BADGE_QUERY = defineQuery(/* groq */ `
   *[_type == "availabilityBadge"][0] {
@@ -40,4 +40,22 @@ export const AVAILABILITY_BADGE_QUERY = defineQuery(/* groq */ `
     message,
     responseTime
   }
-`)
+`);
+
+export const STAFF_BY_TOKEN_QUERY = defineQuery(/* groq */ `
+  *[_type == "staff" && qrToken == $token][0] {
+    _id,
+    name,
+    position,
+    status,
+    badge,
+    note,
+    photo {
+      _type,
+      asset,
+      hotspot,
+      crop,
+      alt
+    }
+  }
+`);
