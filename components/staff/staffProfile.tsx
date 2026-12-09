@@ -97,9 +97,7 @@ export default function StaffProfile({
             <span
               className={`inline-flex items-center gap-2 border px-3 py-1 text-[11px] font-semibold uppercase tracking-wider ${statusStyle.pill}`}
             >
-              <span
-                className={`h-1.5 w-1.5 rounded-full ${statusStyle.dot}`}
-              />
+              <span className={`h-1.5 w-1.5 rounded-full ${statusStyle.dot}`} />
               {statusStyle.label}
             </span>
           </div>
@@ -108,7 +106,7 @@ export default function StaffProfile({
           <div className="grid gap-7 p-5 md:grid-cols-[220px_1fr] md:p-7">
             <div>
               {photoUrl ? (
-                <div className="relative aspect-[4/5] w-full overflow-hidden border border-white/10 bg-white/5">
+                <div className="relative aspect-4/5 w-full overflow-hidden border border-white/10 bg-white/5">
                   <Image
                     src={photoUrl}
                     alt={name}
@@ -119,7 +117,7 @@ export default function StaffProfile({
                   />
                 </div>
               ) : (
-                <div className="flex aspect-[4/5] w-full items-center justify-center border border-white/10 bg-white/[0.04] text-5xl font-semibold tracking-tight text-white/20">
+                <div className="flex aspect-4/5 w-full items-center justify-center border border-white/10 bg-white/4 text-5xl font-semibold tracking-tight text-white/20">
                   {getInitials(name)}
                 </div>
               )}

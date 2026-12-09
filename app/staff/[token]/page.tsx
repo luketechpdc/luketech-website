@@ -29,7 +29,7 @@ type StaffPageProps = {
 const getStaffByToken = cache(async (token: string) => {
   const { data } = await sanityFetch({
     query: STAFF_BY_TOKEN_QUERY,
-    params: { token },
+    params: { qrToken: token },
   });
 
   return (data ?? null) as StaffRecord | null;
@@ -74,9 +74,7 @@ export default async function StaffPage({ params }: StaffPageProps) {
     ? staff.badge
     : "permanent";
 
-  const photoUrl = staff.photo
-    ? getImageUrl(staff.photo, 900) || null
-    : null;
+  const photoUrl = staff.photo ? getImageUrl(staff.photo, 900) || null : null;
 
   return (
     <StaffProfile

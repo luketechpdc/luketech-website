@@ -93,21 +93,21 @@ export const staffType = defineType({
 
           const documentId = context.document?._id?.replace(/^drafts\./, "");
           const client = context.getClient({ apiVersion: "2026-08-08" });
-          const duplicates = await client.fetch<number>(
+          const duplicates = (await client.fetch(
             /* groq */ `count(
-                *[
-                  _type == "staff" &&
-                  qrToken == $token &&
-                  _id != $publishedId &&
-                  _id != $draftId
-                ]
-              )`,
+              *[
+                _type == "staff" &&
+                qrToken == $qrToken &&
+                _id != $publishedId &&
+                _id != $draftId
+              ]
+            )`,
             {
-              token: value,
+              qrToken: value,
               publishedId: documentId ?? "",
               draftId: documentId ? `drafts.${documentId}` : "",
             },
-          );
+          )) as number;
 
           if (duplicates > 0) {
             return "This QR token is already used by another staff member. Generate a new token.";

@@ -43,7 +43,7 @@ export const AVAILABILITY_BADGE_QUERY = defineQuery(/* groq */ `
 `);
 
 export const STAFF_BY_TOKEN_QUERY = defineQuery(/* groq */ `
-  *[_type == "staff" && qrToken == $token][0] {
+  *[_type == "staff" && qrToken == $qrToken][0] {
     _id,
     name,
     position,
