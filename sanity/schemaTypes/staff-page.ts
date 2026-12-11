@@ -27,6 +27,15 @@ export const staffType = defineType({
       validation: (rule) => rule.required().max(120),
     }),
     defineField({
+      name: "staffId",
+      title: "Staff ID",
+      type: "string",
+      description:
+        "Human-readable ID printed on the staff card (optional). Shown on the profile page after the QR code is scanned.",
+      placeholder: "e.g. LT-001",
+      validation: (rule) => rule.max(40),
+    }),
+    defineField({
       name: "photo",
       title: "Photo",
       type: "image",
@@ -48,7 +57,7 @@ export const staffType = defineType({
       title: "Status",
       type: "string",
       description:
-        "Shown on the profile page after the ID QR code is scanned. Use Suspended to flag an ID that should not grant access.",
+        "Shown on the profile page after the ID QR code is scanned. Use Suspended to flag an ID that should not grant access, and Exited when the staff member has left the company.",
       options: {
         list: STAFF_STATUS_OPTIONS,
         layout: "radio",

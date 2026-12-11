@@ -46,6 +46,7 @@ export const STAFF_BY_TOKEN_QUERY = defineQuery(/* groq */ `
   *[_type == "staff" && qrToken == $qrToken][0] {
     _id,
     name,
+    staffId,
     position,
     status,
     badge,

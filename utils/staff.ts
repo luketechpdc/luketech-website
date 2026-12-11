@@ -7,6 +7,7 @@ export const STAFF_STATUS_VALUES = [
   "on_leave",
   "inactive",
   "suspended",
+  "exited",
 ] as const;
 
 export type StaffStatus = (typeof STAFF_STATUS_VALUES)[number];
@@ -16,11 +17,13 @@ export const STAFF_STATUS_LABELS: Record<StaffStatus, string> = {
   on_leave: "On leave",
   inactive: "Inactive",
   suspended: "Suspended",
+  exited: "Exited",
 };
 
 export const STAFF_BADGE_VALUES = [
   "permanent",
   "contract",
+  "casual",
   "intern",
   "volunteer",
   "visitor",
@@ -31,6 +34,7 @@ export type StaffBadge = (typeof STAFF_BADGE_VALUES)[number];
 export const STAFF_BADGE_LABELS: Record<StaffBadge, string> = {
   permanent: "Permanent staff",
   contract: "Contract staff",
+  casual: "Casual worker",
   intern: "Intern",
   volunteer: "Volunteer",
   visitor: "Visitor",

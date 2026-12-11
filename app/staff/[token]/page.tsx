@@ -15,6 +15,7 @@ import {
 
 type StaffRecord = {
   name?: string;
+  staffId?: string;
   position?: string;
   status?: string;
   badge?: string;
@@ -79,6 +80,7 @@ export default async function StaffPage({ params }: StaffPageProps) {
   return (
     <StaffProfile
       name={staff.name ?? "Staff member"}
+      staffId={staff.staffId}
       position={staff.position ?? "Luketech staff"}
       status={status}
       badge={badge}

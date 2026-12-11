@@ -15,6 +15,7 @@ import {
 
 export type StaffProfileProps = {
   name: string;
+  staffId?: string;
   position: string;
   status: StaffStatus;
   badge: StaffBadge;
@@ -60,6 +61,14 @@ const STATUS_STYLES: Record<
     message: "This staff ID has been suspended. Access is not authorised.",
     alert: "border-red-400/30 bg-red-400/10 text-red-200",
   },
+  exited: {
+    label: "Exited",
+    pill: "border-rose-400/30 bg-rose-400/10 text-rose-300",
+    dot: "bg-rose-400",
+    message:
+      "This staff member has left the company. This ID is no longer valid.",
+    alert: "border-rose-400/30 bg-rose-400/10 text-rose-200",
+  },
 };
 
 function getInitials(name: string): string {
@@ -73,6 +82,7 @@ function getInitials(name: string): string {
 
 export default function StaffProfile({
   name,
+  staffId,
   position,
   status,
   badge,
@@ -173,6 +183,14 @@ export default function StaffProfile({
               )}
 
               <dl className="mt-6 grid gap-4 border-t border-white/10 pt-5 sm:grid-cols-2">
+                <div>
+                  <dt className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">
+                    Staff ID
+                  </dt>
+                  <dd className="mt-1 font-mono text-sm text-white/80">
+                    {staffId?.trim() || "Not assigned"}
+                  </dd>
+                </div>
                 <div>
                   <dt className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">
                     Position
