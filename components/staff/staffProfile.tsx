@@ -22,8 +22,8 @@ export type StaffProfileProps = {
   photoUrl?: string | null;
 };
 
-const PRIMARY_PHONE = "08023431553";
-const PRIMARY_PHONE_HREF = "tel:08023431553";
+const PRIMARY_PHONE = "08155876014";
+const PRIMARY_PHONE_HREF = "tel:08155876014";
 const DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
   "Luketech Plumbing and Drilling Company Ltd",
 )}`;
